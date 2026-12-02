@@ -1,0 +1,19 @@
+# Collingwood Window Cleaning — robots.txt
+# Last updated: 2026-05-29
+
+# Open to all compliant crawlers (search + AI) for the public marketing site,
+# except the admin / CRM app surfaces and any backup files. Keeping a single
+# wildcard group ensures major search bots also honour these Disallow rules
+# (a per-engine group would otherwise override them).
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /crm/
+Disallow: /*.bak*
+
+# Block one aggressive content scraper outright.
+User-agent: Bytespider
+Disallow: /
+
+Sitemap: https://www.collingwoodwindowcleaning.ca/sitemap.xml
+Host: www.collingwoodwindowcleaning.ca
