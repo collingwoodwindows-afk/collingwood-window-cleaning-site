@@ -1659,24 +1659,7 @@ footer::after{content:"";position:absolute;top:-1px;left:50%;transform:translate
 }
 </style>
 
-<!-- Firebase SDK — auto-sync leads to CWC Pro CRM -->
-<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
-<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
-<script>
-(function(){
-  try {
-    var app = firebase.initializeApp({
-      apiKey: "AIzaSyBZMTti60FdxAxQXv5T04phDG4HGnUJvJE",
-      authDomain: "cwc-pro-34d0f.firebaseapp.com",
-      projectId: "cwc-pro-34d0f",
-      storageBucket: "cwc-pro-34d0f.appspot.com",
-      messagingSenderId: "68951619696",
-      appId: "1:68951619696:web:694ff3372ba3028bcc5cb5"
-    });
-    window._cwcDb = firebase.firestore();
-  } catch(e) { console.warn('CWC Firebase init skipped:', e.message); }
-})();
-</script>
+
 
 <link rel="preload" href="/css/extras.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="/css/extras.css"></noscript>
@@ -3396,23 +3379,6 @@ document.addEventListener('DOMContentLoaded',function(){
         try { bad[0].scrollIntoView({ block: 'center' }); } catch (e) {}
         return;
       }
-      // Best-effort CRM write (safe if _cwcDb not present)
-      if (window._cwcDb) {
-        try {
-          window._cwcDb.collection('pendingLeads').add({
-            firstName: d.firstName || d.name || '',
-            lastName: d.lastName || '',
-            phone: d.phone || '',
-            email: d.clientEmail || d.email || '',
-            address: d.address || '',
-            service: d.service || '',
-            notes: d.notes || '',
-            source: 'collingwoodwindowcleaning.ca (' + fId + ')',
-            imported: false,
-            submittedAt: new Date().toISOString()
-          });
-        } catch (e) { console.warn('CRM lead write failed:', e); }
-      }
       var x = new XMLHttpRequest();
       x.open('POST', FP, true);
       x.setRequestHeader('Content-Type', 'application/json');
@@ -3442,6 +3408,7 @@ document.addEventListener('DOMContentLoaded',function(){
         if (b) { b.disabled = false; b.textContent = lbl; }
         if (er) { er.innerHTML = 'Connection error - please call <a href="tel:6475619500">(647) 561-9500</a>.'; er.style.display = 'block'; }
       };
+      try{window.cdLead&&window.cdLead(d)}catch(e){}
       x.send(JSON.stringify(d));
     };
   }
@@ -3734,5 +3701,6 @@ document.addEventListener('DOMContentLoaded',function(){
   sync();
 })();
 </script>
+<script src="/js/crewdocket-lead.js" defer></script>
 </body>
 </html>

@@ -983,9 +983,11 @@ function closeMob(){var m=document.getElementById('mobNav');if(m){m.classList.re
     };
     x.onerror=function(){b.disabled=false;b.textContent='Get My Free Quote \u2192';
       er.textContent='Connection error - please call (647) 561-9500.';er.style.display='block';};
-    x.send(JSON.stringify(d));
+    try{window.cdLead&&window.cdLead(d)}catch(e){}
+      x.send(JSON.stringify(d));
   });
 })();
 </script>
+<script src="/js/crewdocket-lead.js" defer></script>
 </body>
 </html>
