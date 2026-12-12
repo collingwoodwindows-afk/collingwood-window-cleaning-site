@@ -766,8 +766,8 @@ footer{background:var(--navy);padding:58px 24px 0;color:rgba(255,255,255,.58)}
 .l-crumb{font-size:.77rem;color:rgba(255,255,255,.55);margin-bottom:15px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}
 .l-crumb a{color:rgba(255,255,255,.48);transition:color .2s;cursor:pointer}
 .l-crumb a:hover{color:var(--white)}
-.loc-hero h1{font-family:var(--fd);font-size:clamp(2.2rem,5vw,3.5rem);color:var(--white);line-height:1.1;margin-bottom:13px}
-.loc-hero h1 em{font-style:italic;color:#60B3F5}
+.loc-hero h1,.loc-hero .loc-title{font-family:var(--fd);font-size:clamp(2.2rem,5vw,3.5rem);color:var(--white);line-height:1.1;margin-bottom:13px}
+.loc-hero h1 em,.loc-hero .loc-title em{font-style:italic;color:#60B3F5}
 .lh-sub{font-size:1.02rem;color:rgba(255,255,255,.61);max-width:580px;line-height:1.72;margin-bottom:26px}
 .l-acts{display:flex;gap:12px;flex-wrap:wrap}
 
@@ -1020,7 +1020,7 @@ footer{background:var(--navy);padding:58px 24px 0;color:rgba(255,255,255,.58)}
 .svc-head,.areas-hd{margin-bottom:clamp(36px,4.4vw,52px)}
 
 /* ── typography craft ── */
-.h-title,.s-ttl,.cta-band h2,.qi h2,.loc-hero h1,.h-card h3,.f-card h3,.why-panel h3{text-wrap:balance}
+.h-title,.s-ttl,.cta-band h2,.qi h2,.loc-hero h1,.loc-hero .loc-title,.h-card h3,.f-card h3,.why-panel h3{text-wrap:balance}
 .h-sub,.s-sub,.svc-card>p,.why-item p,.p-step p,.std-band p,.pm-band p{text-wrap:pretty}
 .h-title{letter-spacing:-.022em}
 .s-ttl{letter-spacing:-.017em}
@@ -1224,7 +1224,7 @@ nav::after{content:"";position:absolute;left:16px;right:16px;bottom:0;height:2px
    UA heading bold (700) never clamps to the heaviest instance. XL display runs
    lighter + tighter (opsz supplies the contrast); small serif runs sturdier. */
 body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
-.h-title,.s-ttl,.cta-band h2,.qi h2,.loc-hero h1{font-weight:500;letter-spacing:-.024em;font-optical-sizing:auto}
+.h-title,.s-ttl,.cta-band h2,.qi h2,.loc-hero h1,.loc-hero .loc-title{font-weight:500;letter-spacing:-.024em;font-optical-sizing:auto}
 .h-title{line-height:1.05;overflow-wrap:break-word}
 .s-ttl,.qi h2{line-height:1.1}
 .cta-band h2{line-height:1.08}
@@ -2882,7 +2882,7 @@ footer::after{content:"";position:absolute;top:-1px;left:50%;transform:translate
   <div class="loc-hero">
     <div class="lh-in">
       <div class="l-crumb"><a href="/">Home</a><span>›</span><a href="/#areas">Service Areas</a><span>›</span><span id="lCrumb"></span></div>
-      <h1 id="lTitle">Window Cleaning in <em>Area</em></h1>
+      <h2 id="lTitle" class="loc-title">Window Cleaning in <em>Area</em></h2>
       <p class="lh-sub" id="lSub"></p>
       <div class="l-acts">
         <a class="btn btn-w" href="javascript:void(0)" onclick="document.getElementById('loc-quote').scrollIntoView({behavior:'smooth',block:'start'});setTimeout(function(){window.scrollBy(0,-78)},400)">Get a Free Quote</a>
