@@ -553,3 +553,15 @@ nav.nav-scrolled{background:rgba(8,20,36,.94) !important;box-shadow:none !import
 .svx-card h3{font-size:1.75rem !important;padding-top:24px !important}
 .svx-card p{font-size:1.02rem}
 @media(max-width:768px){nav{background:rgba(8,20,36,.96) !important}.nav-in{height:64px !important}.nav-logo-img{height:34px !important}.h-title{font-size:clamp(3rem,15vw,4.4rem) !important}}
+.nav-in{height:88px !important}
+.nav-logo-img{height:62px !important;filter:none !important;background:#fff;padding:7px 14px;border-radius:2px;box-sizing:content-box}
+@media(max-width:768px){.nav-in{height:68px !important}.nav-logo-img{height:36px !important;padding:5px 9px}}
+nav,nav.nav-scrolled{background:#fff !important;border-bottom:1px solid #DDE3E8 !important;backdrop-filter:none !important}
+.nav-in{height:84px !important}
+.nav-logo-img{background:none !important;padding:0 !important;height:54px !important}
+.nav-links li a,.nav-links li button{color:#0A1828 !important;font-weight:500}
+.nav-links li a:hover,.nav-links li button:hover,.nav-links li a.active{background:#EDF0F2 !important;color:#0A1828 !important}
+.nav-ph{color:#0A1828 !important;border-color:#DDE3E8 !important;background:none !important}
+.nav-ph svg{color:#1A6FC4}
+@media(max-width:768px){.nav-in{height:64px !important}.nav-logo-img{height:38px !important}.nav-burger span,.hamburger span{background:#0A1828 !important}}
+@media(max-width:768px){nav{left:0 !important;right:0 !important;top:0 !important;margin:0 !important;width:100% !important}}
