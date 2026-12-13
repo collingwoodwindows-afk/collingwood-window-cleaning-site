@@ -517,3 +517,39 @@ html, body { max-width:100%; overflow-x:clip; }
 @media(max-width:640px){.nav-logo-img{height:40px}}
 .nav-logo-img{height:40px !important;filter:brightness(0) invert(1)}
 @media(max-width:640px){.nav-logo-img{height:30px !important}}
+
+/* ═══════ Editorial pass: flat, photographic, large grotesk type ═══════ */
+html:root{--fd:'Geist','Instrument Sans',system-ui,sans-serif;--fb:'Geist','Instrument Sans',system-ui,sans-serif}
+body{font-family:var(--fb)}
+.h-title,.s-ttl,.svx-card h3,.h-card h3,.why-panel h3,.hs-num,.s-box .sn{font-family:var(--fd) !important;font-weight:700 !important;letter-spacing:-.045em !important}
+.h-title{font-size:clamp(3.2rem,6.4vw,6rem) !important;line-height:.95 !important}
+.h-title em,.s-ttl em{font-style:normal !important;font-weight:700 !important;color:#7DBDF2 !important}
+.s-ttl{font-size:clamp(2.6rem,5.6vw,5rem) !important;line-height:.96 !important}
+.h-sub{font-size:1.2rem !important;max-width:520px}
+.hs-num{font-weight:600 !important;letter-spacing:-.04em !important}
+/* nav: flat full-width bar */
+nav{top:0 !important;left:0 !important;transform:none !important;width:100% !important;max-width:none !important;border-radius:0 !important;border:0 !important;border-bottom:1px solid rgba(255,255,255,.12) !important;background:rgba(8,20,36,.55) !important;box-shadow:none !important}
+nav.nav-scrolled{background:rgba(8,20,36,.94) !important;box-shadow:none !important}
+.nav-in{max-width:1320px !important;height:76px !important}
+.nav-links li a,.nav-links li button{border-radius:0 !important;font-size:.9rem !important;color:rgba(255,255,255,.78) !important}
+.nav-ph{border:0 !important;font-size:.9rem !important}
+.nav-logo-img{height:46px !important}
+/* sharp, confident controls */
+.btn,.nav .btn,.h-card button,.h-card input,.h-card select,.svx-card,.svx-card .svx-go,.rev-cta a{border-radius:2px !important}
+.btn{font-weight:600;letter-spacing:-.01em}
+#home .h-card{border-radius:0 !important;border-top:0 !important;box-shadow:none !important}
+#home .cwc-hero-photo{filter:saturate(1.05) !important}
+#home .cwc-hero-photo::after{background:linear-gradient(180deg,rgba(6,16,30,.55) 0%,rgba(6,16,30,.2) 35%,rgba(6,16,30,.82) 100%),linear-gradient(90deg,rgba(6,16,30,.7),rgba(6,16,30,0) 65%) !important}
+#home .h-badge{text-transform:uppercase;font-size:.78rem !important;letter-spacing:.18em !important;color:#fff !important;border:0 !important;padding:0 0 0 52px !important;position:relative;background:none !important}
+#home .h-badge::before{display:block !important;content:"";position:absolute;left:0;top:50%;width:36px;height:1px;background:#7DBDF2;border-radius:0;box-shadow:none;animation:none}
+/* section eyebrow lines + flat surfaces */
+.s-tag,.s-lbl,.eyebrow{letter-spacing:.18em !important}
+#services,#why,#process,#areas,#reviews{background:#EDF0F2 !important}
+#gallery,.pm-band,.std-band{background:#0A1828 !important}
+.svx-card{box-shadow:none !important;border:0 !important;background:#fff !important}
+.svx-dark{background:#0F2238 !important}
+.svx-card .svx-ph{height:260px !important}
+.svx-dark .svx-ph{height:100% !important}
+.svx-card h3{font-size:1.75rem !important;padding-top:24px !important}
+.svx-card p{font-size:1.02rem}
+@media(max-width:768px){nav{background:rgba(8,20,36,.96) !important}.nav-in{height:64px !important}.nav-logo-img{height:34px !important}.h-title{font-size:clamp(3rem,15vw,4.4rem) !important}}
