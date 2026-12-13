@@ -513,3 +513,7 @@ html, body { max-width:100%; overflow-x:clip; }
   .svx-dark h3{padding-top:26px}
   .svx-dark .svx-go{align-self:end}
 }
+.nav-logo-img{height:48px;width:auto;display:block}
+@media(max-width:640px){.nav-logo-img{height:40px}}
+.nav-logo-img{height:40px !important;filter:brightness(0) invert(1)}
+@media(max-width:640px){.nav-logo-img{height:30px !important}}
