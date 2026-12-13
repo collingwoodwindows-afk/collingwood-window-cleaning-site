@@ -470,3 +470,27 @@ html, body { max-width:100%; overflow-x:clip; }
 /* v22b legible floors: gallery chip text was 9.6px on phones */
 .cwc-ed-cell .badge{font-size:.68rem}
 .ed-cap .r{font-size:.68rem}
+
+/* ═══════ Hero: real crew photography, no decorative orbs ═══════ */
+#home .h-orb1,#home .h-orb2,#home .h-panes,#home .h-grid{display:none !important}
+#home .cwc-hero-photo{
+  display:block !important;position:absolute;inset:0;z-index:0;
+  background:url('/images/cwc-action-1-w1200.jpg') 30% 35%/cover no-repeat !important;
+  filter:saturate(.9) contrast(1.04);
+}
+#home .cwc-hero-photo::after{
+  display:block !important;content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(7,20,38,.97) 0%,rgba(7,20,38,.88) 38%,rgba(7,20,38,.55) 70%,rgba(7,20,38,.35) 100%) !important;
+}
+#home .h-badge{background:none;border:0;padding:0;border-radius:0;color:#9CCBF3;letter-spacing:.14em;border-bottom:1px solid rgba(147,200,245,.35);padding-bottom:10px;margin-bottom:6px}
+#home .h-badge::before{display:none}
+#home .h-title{font-size:clamp(3rem,6.2vw,5.2rem);line-height:1;letter-spacing:-.03em}
+#home .h-sub{color:rgba(255,255,255,.82);font-size:1.12rem;max-width:500px}
+#home .h-card{border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.45);border-top:4px solid #1A6FC4}
+#home .h-stats>div{border-left:2px solid rgba(147,200,245,.4);padding-left:14px}
+@media(max-width:880px){
+  #home .cwc-hero-photo{background-position:40% 30% !important}
+  #home .cwc-hero-photo::after{background:linear-gradient(180deg,rgba(7,20,38,.92),rgba(7,20,38,.8)) !important}
+}
+#home .h-badge{background:none !important;border:0 !important;border-bottom:1px solid rgba(147,200,245,.35) !important;border-radius:0 !important;padding:0 0 10px !important}
+#home .h-badge::before{display:none !important}
