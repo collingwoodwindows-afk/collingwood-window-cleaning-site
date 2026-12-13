@@ -565,3 +565,32 @@ nav,nav.nav-scrolled{background:#fff !important;border-bottom:1px solid #DDE3E8 
 .nav-ph svg{color:#1A6FC4}
 @media(max-width:768px){.nav-in{height:64px !important}.nav-logo-img{height:38px !important}.nav-burger span,.hamburger span{background:#0A1828 !important}}
 @media(max-width:768px){nav{left:0 !important;right:0 !important;top:0 !important;margin:0 !important;width:100% !important}}
+
+/* ═══════ Flat sweep: square corners, no glass, no soft shadows ═══════ */
+section :is(div,article,a,li,button,img,span,figure){border-radius:0 !important}
+section :is(div,article,figure,a,li,img){box-shadow:none !important}
+.nav-links li a,.nav-links li button,.btn,input,select,textarea{border-radius:0 !important}
+em,.italic{font-style:normal !important}
+section em{font-weight:inherit;color:#5AA9EC}
+#services em,#why em,#process em,#areas em,#reviews em{color:#1A6FC4 !important}
+.h-title em,.s-ttl em{color:#7DBDF2 !important}
+#services .s-ttl em,#why .s-ttl em,#process .s-ttl em,#areas .s-ttl em,#reviews .s-ttl em{color:#1A6FC4 !important}
+/* dark panels: solid, no gradient glow */
+.svx-dark,.pm-card,.cm-card,.why-panel,.hs-box,.s-box{background-image:none !important;background-color:#0F2238 !important;border:1px solid rgba(255,255,255,.08) !important}
+.pm-band,.pm-section,#commercial{background-image:none !important;background-color:#0A1828 !important}
+#commercial::before,#commercial::after,.pm-band::before,.pm-band::after{display:none !important}
+/* pills/tags -> flat labels */
+.chip,.tag,.pill,.svx-tags span,.pm-pill,.job-tag,.gl-tag,.gl-badge{border-radius:0 !important;background:transparent !important;border:0 !important;border-bottom:1px solid currentColor !important;padding:0 0 2px !important}
+/* light cards: hairline instead of shadow */
+.svx-mini,.bundle,.step,.rev-card,.area-card,.cwc-card{background:#fff !important;border:1px solid #D5DCE3 !important}
+/* services bundle strip: drop the orange gradient */
+.bundle,.svx-bundle{background:#fff !important;border-left:0 !important;border:1px solid #D5DCE3 !important}
+.bundle .btn,.svx-bundle .btn,.svx-bundle a{background:#1A6FC4 !important;color:#fff !important}
+/* tighter, larger vertical rhythm */
+section{scroll-margin-top:84px}
+.svc-card,.svc-card.dk,.pp-copy,.cta-band,.svx-offer{border-radius:0 !important;box-shadow:none !important}
+.svc-card.dk,.pp-copy{background:#0F2238 !important;background-image:none !important}
+.cta-band{background:#1A6FC4 !important;background-image:none !important}
+.svx-offer{background:#fff !important;background-image:none !important;border:1px solid #D5DCE3 !important}
+.svx-offer .btn,.svx-offer :is(span,b):last-child{background:#1A6FC4 !important;background-image:none !important;color:#fff !important;box-shadow:none !important}
+footer{background:#06101C !important;background-image:none !important}
