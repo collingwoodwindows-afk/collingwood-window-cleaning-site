@@ -1680,6 +1680,8 @@ footer::after{content:"";position:absolute;top:-1px;left:50%;transform:translate
 
 <link rel="preload" href="/css/extras.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="/css/extras.css"></noscript>
+<link rel="stylesheet" href="/css/bay.css">
+<link rel="icon" href="/panes.svg" type="image/svg+xml">
 </head>
 <body>
 <a class="skip-link" href="#services">Skip to content</a>
@@ -1702,12 +1704,8 @@ footer::after{content:"";position:absolute;top:-1px;left:50%;transform:translate
 <!-- NAV -->
 <nav id="mainNav">
   <div class="nav-in">
-    <a class="nav-logo" href="/" aria-label="Go to top of page" onclick="if(location.pathname==='/'||location.pathname===''){if(event){event.preventDefault();event.stopPropagation();}window.scrollTo({top:0,behavior:'smooth'});if(typeof closeMob==='function')closeMob();return false;}">
-      <div class="nav-logo-mark">
-        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
-      </div>
-      <svg width="172" height="38" viewBox="0 0 172 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Collingwood Window Cleaning"><text y="20" font-family="Montserrat,sans-serif" font-size="14.5" font-weight="800" letter-spacing="1.6"><tspan x="1" fill="#60B3F5">COLLING</tspan><tspan fill="#E8F4FF">WOOD</tspan></text><text x="2" y="33" font-family="Montserrat,sans-serif" font-size="7.2" font-weight="600" fill="#60B3F5" letter-spacing="4.8" opacity="0.72">WINDOW CLEANING</text></svg>
-    </a>
+    <a class="nav-logo" href="/" aria-label="Collingwood Window Cleaning home" onclick="if(location.pathname==='/'||location.pathname===''){if(event){event.preventDefault();event.stopPropagation();}window.scrollTo({top:0,behavior:'smooth'});if(typeof closeMob==='function')closeMob();return false;}">
+      <img src="/panes.svg" width="48" height="46" alt=""><span class="wordmark">Collingwood<small>Window Cleaning</small></span></a>
     <ul class="nav-links">
       <li class="nav-svc">
         <button data-sec="services" aria-haspopup="true" aria-expanded="false" onclick="goTo('services')">Services</button>
@@ -1782,38 +1780,50 @@ footer::after{content:"";position:absolute;top:-1px;left:50%;transform:translate
 <div id="main-site">
 
 <section id="home">
-  <!-- cwc-seamless-v1 BEGIN hero-photo --><div class="cwc-hero-photo" aria-hidden="true"></div><!-- cwc-seamless-v1 END hero-photo -->
-<!-- /* v15A-5 */:32173301 -->
-<div class="cwc-hero-depth" aria-hidden="true"></div>
-  <div class="h-bg"><div class="h-grid"></div></div>
-  <div class="h-panes" aria-hidden="true"></div>
   <div class="h-wrap">
-    <div>
-      <div style="display:flex;flex-direction:column;align-items:flex-start;gap:0;margin-bottom:22px">
-        <div class="book-badge">
-          <span class="book-pulse"></span>Now Booking Fall 2026 &middot; Georgian Bay Since 2012</div>
-      </div>
-      <h1 class="h-title">Crystal Clear.<br><em>Every Time.</em></h1>
-      <p class="h-sub">Windows, gutters, power washing, and parking garage cleaning — for homes, condos, and commercial properties across Collingwood, the Blue Mountains, Georgian Bay, and Grey County. Fully insured. No shortcuts.</p>
-      <div class="h-acts">
-        <button class="btn btn-p" onclick="var f=document.getElementById('hForm');if(f){f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){var i=f.querySelector('input[name=firstName]');if(i)i.focus({preventScroll:true});},450);}">Get a Free Quote</button>
-        <a class="btn btn-o" href="tel:6475619500">
+    <div class="bay-kicker"><svg aria-hidden="true" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><use href="#ic-pin"/></svg>Serving Georgian Bay since 2012</div>
+    <h1 class="h-title">Window cleaning<br><em>in Collingwood.</em></h1>
+    <p class="h-sub">Inside and out, including screens and tracks. Book window cleaning on its own or add gutters and power washing to the same visit.</p>
+    <div class="h-acts">
+      <button class="btn btn-p" onclick="document.getElementById(&quot;quickQuote&quot;).showModal()">Get a Free Quote <span aria-hidden="true">&rarr;</span></button>
+      <a class="btn btn-o" href="tel:6475619500">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
           (647) 561-9500
         </a>
       </div>
-      <div class="h-stats">
-        <div><div class="hs-num">2012</div><div class="hs-lbl"><svg class="hs-ic" aria-hidden="true"><use href="#ic-calendar"/></svg>On the Job Since</div></div>
-        <div><div class="hs-num">2,000<em>+</em></div><div class="hs-lbl"><svg class="hs-ic" aria-hidden="true"><use href="#ic-check"/></svg>Happy Customers</div></div>
-        <div><div class="hs-num">14</div><div class="hs-lbl"><svg class="hs-ic" aria-hidden="true"><use href="#ic-pin"/></svg>Communities</div></div>
-      </div>
-    </div>
-
-    <!-- HERO FORM -->
+      <button class="bay-rating" onclick="goTo(&quot;reviews&quot;)"><span aria-hidden="true"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></span> <strong>5.0</strong> on Google &nbsp;·&nbsp; 34 reviews</button>
+  </div>
+  <figure class="fieldwork" aria-label="Our work">
+    <img src="/images/cwc-action-1-w1200.webp" fetchpriority="high" alt="Crew member cleaning upper windows on a brick building with a water-fed pole">
+    <figcaption><div aria-live="polite"><small>01 / 03</small><strong>Window cleaning</strong></div>
+      <button type="button" aria-label="Previous job photo">&#8592;</button><button type="button" aria-label="Next job photo">&#8594;</button>
+    </figcaption>
+  </figure>
+  <script>
+    (() => {
+      const jobs = [
+        ['action-1','Window cleaning','Crew member cleaning upper windows on a brick building with a water-fed pole'],
+        ['gutter-1','Gutter cleaning','Crew member working at the gutter above a porch'],
+        ['powerwash-1','Power washing','Washing the exterior of a commercial building']
+      ];
+      const figure = document.querySelector('.fieldwork');
+      let current = 0;
+      figure.querySelectorAll('button').forEach((button,i) => button.onclick = () => {
+        current = (current + (i ? 1 : -1) + jobs.length) % jobs.length;
+        const [file,title,alt] = jobs[current];
+        const photo = figure.querySelector('img');
+        photo.src = `/images/cwc-${file}-w1200.webp`;
+        photo.alt = alt;
+        figure.querySelector('small').textContent = `0${current+1} / 03`;
+        figure.querySelector('strong').textContent = title;
+      });
+    })();
+  </script>
+  <dialog id="quickQuote" aria-labelledby="quickTitle">
     <div class="h-card">
-      <h3>Get Your Free Quote</h3>
-      <p>Same-day response. No obligation, ever.</p>
-      <p class="side-proof"><span style="color:#F59E0B">&#9733;</span> 5.0 on Google &middot; 34 reviews</p>
+      <button class="dismiss" aria-label="Close quote form" onclick="this.closest(&quot;dialog&quot;).close()">×</button>
+      <h3 id="quickTitle">Get Your Free Quote</h3>
+      <p>Same-day response. No obligation.</p>
       <div class="f-err" id="hErr"></div>
       <form id="hForm" method="POST" action="https://formspree.io/f/xdapklbn" novalidate>
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
@@ -1854,48 +1864,37 @@ footer::after{content:"";position:absolute;top:-1px;left:50%;transform:translate
         </div>
       </div>
     </div>
-    <!-- Mini stat boxes removed — duplicated the .h-stats row above and cluttered hero -->
-
-  </div>
+    </dialog>
 </section>
-
-<!-- TRUST BAR -->
-<div class="trust-bar">
-  <div class="trust-in">
-    <div class="t-item"><svg class="t-ic t-ic-gold" aria-hidden="true"><use href="#ic-star"/></svg>5.0 on Google &middot; 34 reviews</div>
-    <div class="t-item"><svg class="t-ic" aria-hidden="true"><use href="#ic-shield"/></svg>Fully Licensed &amp; Insured</div>
-    <div class="t-item"><svg class="t-ic" aria-hidden="true"><use href="#ic-check"/></svg>Streak-Free Guarantee</div>
-    <div class="t-item"><svg class="t-ic" aria-hidden="true"><use href="#ic-shield"/></svg>$2M Liability · WSIB</div>
-    <div class="t-item"><svg class="t-ic" aria-hidden="true"><use href="#ic-calendar"/></svg>Same-Week Scheduling</div>
-    <div class="t-item"><svg class="t-ic" aria-hidden="true"><use href="#ic-pin"/></svg>Local Collingwood Crew</div>
-  </div>
+<div class="assurances">
+  <div><svg aria-hidden="true"><use href="#ic-pin"/></svg>14 communities served</div>
+  <div><svg aria-hidden="true"><use href="#ic-shield"/></svg>$2M insured &amp; WSIB</div>
+  <div><svg aria-hidden="true"><use href="#ic-check"/></svg>Streak-free guarantee</div>
+  <div><svg aria-hidden="true"><use href="#ic-calendar"/></svg>Same-week scheduling</div>
 </div>
-
-<!-- SERVICES -->
 <section id="services">
   <div class="svc-head fu">
     <div class="s-lbl">Services</div>
-    <h2 class="s-ttl">What we do.<br><em>Done right.</em></h2>
-    <p class="s-sub">Ten services. One standard. From cottage windows to condo parking garages — the same local crew, the same finish, every time.</p>
+    <h2 class="s-ttl">What do you need cleaned?</h2>
   </div>
   <div class="svx">
     <a class="svx-card fu" href="/services/window-cleaning/">
-      <span class="svx-ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="12" y1="3" x2="12" y2="10"/><line x1="3" y1="14" x2="21" y2="14"/><line x1="3" y1="18" x2="21" y2="18" stroke-dasharray="2 1.5"/></svg></span>
+      <img class="job-shot" loading="lazy" src="/images/cwc-residential-pole-w768.webp" alt="">
       <h3>Window Cleaning</h3>
       <p>Interior, exterior, screens. Purified water &mdash; no residue, no streaks, ever.</p>
-      <span class="svx-go">Explore<i>&rarr;</i></span>
+      <span class="svx-go">See what’s included <i>&rarr;</i></span>
     </a>
     <a class="svx-card fu" href="/services/gutter-cleaning/">
-      <span class="svx-ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v3a8 8 0 01-8 8 8 8 0 01-8-8V5z"/><line x1="12" y1="16" x2="12" y2="21"/><line x1="8" y1="21" x2="16" y2="21"/></svg></span>
+      <img class="job-shot" loading="lazy" src="/images/cwc-gutter-1-w768.webp" alt="">
       <h3>Gutter Cleaning</h3>
       <p>Full debris removal, every downspout flushed, inspected before it gets expensive.</p>
-      <span class="svx-go">Explore<i>&rarr;</i></span>
+      <span class="svx-go">See what’s included <i>&rarr;</i></span>
     </a>
     <a class="svx-card fu" href="/services/power-washing/">
-      <span class="svx-ic"><svg viewBox="0 0 24 24"><path d="M7 3h10l2 7H5L7 3z"/><path d="M5 10c0 0-1 1-1 4s1 7 8 7 8-4 8-7-1-4-1-4"/><line x1="12" y1="10" x2="12" y2="21" stroke-dasharray="2 2"/></svg></span>
+      <img class="job-shot" loading="lazy" src="/images/cwc-powerwash-1-w768.webp" alt="">
       <h3>Power Washing</h3>
       <p>Driveways, decks, siding. Pressure matched to the surface &mdash; restored, not damaged.</p>
-      <span class="svx-go">Explore<i>&rarr;</i></span>
+      <span class="svx-go">See what’s included <i>&rarr;</i></span>
     </a>
     <a class="svx-feat fu" href="/services/parking-garage-cleaning/">
       <span class="svx-feat-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 16.5V7.5h3.2a2.6 2.6 0 0 1 0 5.2H10"/></svg></span>
@@ -1912,13 +1911,13 @@ footer::after{content:"";position:absolute;top:-1px;left:50%;transform:translate
       <span class="svx-ic"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 10h20M7 4v6M12 4v6M17 4v6"/><line x1="6" y1="15" x2="8" y2="15"/><line x1="11" y1="15" x2="13" y2="15"/><line x1="16" y1="15" x2="18" y2="15"/></svg></span>
       <h3>High-Rise Windows</h3>
       <p>Water-fed poles to 50+ ft from the ground; certified rope-access partners above.</p>
-      <span class="svx-go">Explore<i>&rarr;</i></span>
+      <span class="svx-go">See what’s included <i>&rarr;</i></span>
     </a>
     <a class="svx-card svx-dark fu" href="/services/commercial/">
       <span class="svx-ic"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
       <h3>Commercial Cleaning</h3>
       <p>Storefronts, offices, condos &mdash; recurring schedules, one consolidated invoice.</p>
-      <span class="svx-go">Explore<i>&rarr;</i></span>
+      <span class="svx-go">See what’s included <i>&rarr;</i></span>
     </a>
     <a class="svx-mini fu" href="/services/soft-washing/">
       <span class="svx-ic"><svg viewBox="0 0 24 24"><path d="M12 2s5 6 5 10a5 5 0 0 1-10 0c0-4 5-10 5-10z"/></svg></span>
@@ -1956,7 +1955,7 @@ footer::after{content:"";position:absolute;top:-1px;left:50%;transform:translate
 <section id="gallery">
   <div class="gal-head fu">
     <div class="s-lbl">2025 Portfolio · Curated</div>
-    <h2 class="s-ttl">The real thing.<br><em>Photographed on the job.</em></h2>
+    <h2 class="s-ttl">On the job <em>around Georgian Bay</em></h2>
     <p class="s-sub">Twenty-nine jobs across Georgian Bay. No stock photos, no staging — just our work, exactly as we left it. Tap any photo to view full size.</p>
   </div>
 
@@ -2541,7 +2540,7 @@ footer::after{content:"";position:absolute;top:-1px;left:50%;transform:translate
   <div class="why-wrap">
     <div>
       <div class="s-lbl fu">Why Collingwood Window Cleaning</div>
-      <h2 class="s-ttl fu">We're local.<br><em>We give a damn.</em></h2>
+      <h2 class="s-ttl fu">A local crew.<br><em>2,000+ customers.</em></h2>
       <p class="s-sub fu">We live and work here. Not a franchise call centre. You get our actual crew — same people, every time.</p>
       <div class="why-items">
         <div class="why-item fu"><div class="why-n">01</div><div><h4>Fully insured, no exceptions</h4><p>$2M commercial general liability. WSIB certified. We send you the certificate before we show up.</p></div></div>
@@ -2562,7 +2561,7 @@ footer::after{content:"";position:absolute;top:-1px;left:50%;transform:translate
         <div class="s-box"><div class="sn">2012</div><div class="sl">On The Job Since</div></div>
       </div>
       <div class="p-rev">
-        <div class="prs">★★★★★</div>
+        <div class="prs"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
         "Six guys showed up, every window inside and out done in 90 minutes. Honestly shocked at how clean everything looked. Booked them for fall on the spot."
         <div class="pra">Sarah H. — Thornbury, ON</div>
       </div>
@@ -2722,24 +2721,24 @@ footer::after{content:"";position:absolute;top:-1px;left:50%;transform:translate
   <div class="rev-top">
     <div>
       <div class="s-lbl fu">Customer Reviews</div>
-      <h2 class="s-ttl fu" style="margin-bottom:0">Don't take<br><em>our word for it.</em></h2>
+      <h2 class="s-ttl fu" style="margin-bottom:0">What our <em>customers say</em></h2>
       <p class="s-sub fu" style="margin-top:12px">5.0 on Google — from homeowners, condo boards, and storefronts across Georgian Bay since 2012.</p>
     </div>
-    <div class="g-badge fu"><span class="gb-stars">★★★★★</span><span class="gb-num">5.0</span><span class="gb-cnt">34 Google reviews</span></div>
+    <div class="g-badge fu"><span class="gb-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></span><span class="gb-num">5.0</span><span class="gb-cnt">34 Google reviews</span></div>
   </div>
   <div class="rev-grid" style="max-width:1160px;margin:0 auto">
     <div class="r-card fu" style="transition-delay:.05s">
-      <div class="r-stars">★★★★★</div>
+      <div class="r-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
       <p class="r-txt">"Couldn't be happier with this service! Windows look perfect! Communication was excellent!"</p>
       <div class="r-foot"><div class="r-av" style="background:#4285F4">CT</div><div><div class="r-name">Claire Tranter</div><div class="r-loc r-g"><svg width="13" height="13" aria-hidden="true"><use href="#ic-google"/></svg>Google Review</div></div></div>
     </div>
     <div class="r-card fu" style="transition-delay:.12s">
-      <div class="r-stars">★★★★★</div>
+      <div class="r-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
       <p class="r-txt">"Kevin did a great job — inside and outside windows, screens and gutters. He was efficient and effective. I would have him back. Very impressed."</p>
       <div class="r-foot"><div class="r-av" style="background:#34A853">LM</div><div><div class="r-name">Leith McKay</div><div class="r-loc r-g"><svg width="13" height="13" aria-hidden="true"><use href="#ic-google"/></svg>Google Review</div></div></div>
     </div>
     <div class="r-card fu" style="transition-delay:.19s">
-      <div class="r-stars">★★★★★</div>
+      <div class="r-stars"><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg><svg><use href="#ic-star"/></svg></div>
       <p class="r-txt">"Excellent service! Would highly recommend!! My windows look great...thank you!!"</p>
       <div class="r-foot"><div class="r-av" style="background:#9B59B6">AM</div><div><div class="r-name">Anne McRae</div><div class="r-loc r-g"><svg width="13" height="13" aria-hidden="true"><use href="#ic-google"/></svg>Google Review</div></div></div>
     </div>
@@ -2758,7 +2757,7 @@ footer::after{content:"";position:absolute;top:-1px;left:50%;transform:translate
   <div class="hfaq-in">
     <div class="hfaq-hd">
       <div class="s-lbl fu">Common Questions</div>
-      <h2 class="s-ttl fu">Answers, <em>before you call.</em></h2>
+      <h2 class="s-ttl fu">Frequently asked <em>questions</em></h2>
       <p class="s-sub fu">The six things people ask us most. Anything else, just pick up the phone.</p>
     </div>
     <details class="hfaq-item fu" id="faq-cost"><summary>How much does window cleaning cost in Collingwood?</summary><div class="hfaq-a">Every property is different, so we quote each one individually rather than posting a price that turns out to be wrong. Send us your address and roughly how many windows you have and most quotes come back the same day &mdash; free, with no site visit needed for a typical home.</div></details>
@@ -2788,7 +2787,7 @@ footer::after{content:"";position:absolute;top:-1px;left:50%;transform:translate
   <div class="q-wrap">
     <div class="qi">
       <div class="s-lbl fu">Get in Touch</div>
-      <h2 class="fu">Free quote.<br><em>Fast answer.</em></h2>
+      <h2 class="fu">Get a <em>free quote</em></h2>
       <p class="fu">Thirty seconds to fill out — a real person replies, usually the same day. For fastest service, call or text us directly.</p>
       <div class="c-list">
         <div class="c-item fu"><div class="c-ico"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div><div><div class="c-lbl">Call or Text</div><div class="c-val"><a href="tel:6475619500">(647) 561-9500</a> &middot; <a href="sms:+16475619500">Text us</a></div></div></div>
